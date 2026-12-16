@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#070605" />
+  <title>十九载 · 向未来 | 欧为照明成立19周年暨新工业园乔迁盛典</title>
+  <meta name="description" content="欧为照明成立19周年暨新工业园乔迁盛典 · 2027.01.17 18:00 · 欧为照明正门广场，诚邀拨冗莅临。" />
+  <meta property="og:title" content="十九载 · 向未来 | 欧为照明19周年暨新工业园乔迁盛典" />
+  <meta property="og:description" content="乔迁新址，智启新程。2027.01.17 18:00 · 欧为照明正门广场，期待如约相聚。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/owbg.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- 字体异步加载：网络受限时直接使用本地宋体，不阻塞首屏 -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Noto+Serif+SC:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Noto+Serif+SC:wght@300;400;500;600&display=swap" rel="stylesheet" /></noscript>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="locked">
+
+  <!-- 公共 SVG 定义 -->
+  <svg class="svg-defs" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#ffffff" />
+        <stop offset="0.5" stop-color="#f2efe8" />
+        <stop offset="1" stop-color="#d9d2c5" />
+      </linearGradient>
+    </defs>
+    <symbol id="emblem" viewBox="0 0 120 120">
+      <g fill="none" stroke="url(#goldGrad)" stroke-width="1">
+        <rect x="35" y="35" width="50" height="50" transform="rotate(45 60 60)" opacity="0.95" />
+        <rect x="42.5" y="42.5" width="35" height="35" transform="rotate(45 60 60)" opacity="0.45" />
+        <path d="M60 8v13M60 99v13M8 60h13M99 60h13M23 23l9 9M88 88l9 9M97 23l-9 9M32 88l-9 9" opacity="0.5" />
+        <circle cx="60" cy="60" r="2.4" fill="url(#goldGrad)" stroke="none" />
+      </g>
+      <text x="60" y="67.5" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="23" letter-spacing="1" fill="url(#goldGrad)">19</text>
+    </symbol>
+  </svg>
+
+  <div class="stage" id="stage">
+
+    <!-- 篇章指示 -->
+    <nav class="page-dots" id="pageDots" aria-label="篇章指示">
+      <button type="button" data-target="#top" aria-label="封面"></button>
+      <button type="button" data-target="#invitation" aria-label="邀请函"></button>
+      <button type="button" data-target="#agenda" aria-label="庆典流程"></button>
+      <button type="button" data-target="#venue" aria-label="庆典坐标"></button>
+      <button type="button" data-target="#rsvp" aria-label="回执"></button>
+    </nav>
+
+    <main>
+
+      <!-- 第一屏 · 封面 -->
+      <header class="cover screen" id="top">
+        <canvas id="dust" aria-hidden="true"></canvas>
+        <span class="cover-watermark" aria-hidden="true">19</span>
+        <div class="frame" aria-hidden="true">
+          <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        </div>
+
+        <div class="cover-inner">
+          <img class="emblem-img cover-emblem" src="assets/ow.png" alt="欧为照明" />
+          <p class="eyebrow">19TH ANNIVERSARY</p>
+          <h1 class="cover-title" tabindex="-1"><span>十九载</span><span>向未来</span></h1>
+          <div class="rule" aria-hidden="true"><i></i><b></b><i></i></div>
+          <p class="cover-sub">乔迁新址，智启新程</p>
+          <p class="cover-org">欧为照明成立 19 周年暨新工业园乔迁盛典</p>
+          <p class="cover-date">2027.01.17 <span>SUNDAY</span> · 18:00</p>
+          <p class="cover-place">欧为照明正门广场</p>
+
+          <div class="cover-countdown" data-target="2027-01-17T18:00:00+08:00" aria-label="距离盛典开始">
+            <div class="cc-item"><b data-cd="d">--</b><span>天</span></div>
+            <div class="cc-item"><b data-cd="h">--</b><span>时</span></div>
+            <div class="cc-item"><b data-cd="m">--</b><span>分</span></div>
+            <div class="cc-item"><b data-cd="s">--</b><span>秒</span></div>
+          </div>
+        </div>
+
+        <a class="scroll-cue" href="#invitation" aria-label="下滑启阅邀请函">
+          <span>下滑启阅</span>
+          <i aria-hidden="true"></i>
+        </a>
+      </header>
+
+      <!-- 第二屏 · 邀请正文 -->
+      <section class="screen invitation" id="invitation" aria-labelledby="invitationTitle">
+        <div class="wrap">
+          <div class="section-head fx">
+            <p class="eyebrow">A LETTER TO YOU</p>
+            <h2 class="section-title" id="invitationTitle">感 恩 同 行</h2>
+            <span class="ornament" aria-hidden="true"><i></i><b></b><i></i></span>
+          </div>
+
+          <article class="letter">
+            <p class="fx greeting" style="--d:.14s">尊敬的各位领导、合作伙伴、家人们：</p>
+            <p class="fx" style="--d:.24s">十九载光阴，是一段砥砺前行的奋斗史，更是一段同心同行的温暖旅程。</p>
+            <p class="fx" style="--d:.34s">感恩每一位伙伴的信任与陪伴，感恩每一位家人的坚守与付出。</p>
+            <p class="fx" style="--d:.44s">今朝新园落成，喜迁新址，这是欧为照明崭新的起点。</p>
+            <p class="fx" style="--d:.54s">诚邀您莅临欧为照明成立 19 周年暨新工业园乔迁盛典，让我们共忆来时路，智启新程，向未来再出发！</p>
+            <p class="fx sign" style="--d:.66s">欧为照明<span>敬邀</span></p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 第三屏 · 庆典流程 -->
+      <section class="screen agenda" id="agenda" aria-labelledby="agendaTitle">
+        <div class="wrap">
+          <div class="section-head fx">
+            <p class="eyebrow">AGENDA</p>
+            <h2 class="section-title" id="agendaTitle">庆 典 流 程</h2>
+            <span class="ornament" aria-hidden="true"><i></i><b></b><i></i></span>
+          </div>
+
+          <ol class="agenda-list">
+            <li class="fx-g" style="--d:.12s">
+              <div class="time">18:00<em>–</em>18:30</div>
+              <span class="dot" aria-hidden="true"></span>
+              <div class="body">
+                <h3>庆典仪式</h3>
+                <p>舞狮 · 剪彩 · 点睛 · 揭幕</p>
+              </div>
+            </li>
+            <li class="fx-g" style="--d:.2s">
+              <div class="time">18:30<em>–</em>19:00</div>
+              <span class="dot" aria-hidden="true"></span>
+              <div class="body">
+                <h3>领导致辞</h3>
+                <p>回望十九载，共启新程</p>
+              </div>
+            </li>
+            <li class="fx-g" style="--d:.28s">
+              <div class="time">19:00</div>
+              <span class="dot" aria-hidden="true"></span>
+              <div class="body">
+                <h3>晚宴开始</h3>
+                <p>新园夜色 · 举杯同庆</p>
+              </div>
+            </li>
+            <li class="fx-g" style="--d:.36s">
+              <div class="time">19:00<em>–</em>20:40</div>
+              <span class="dot" aria-hidden="true"></span>
+              <div class="body">
+                <h3>节目表演及抽奖颁奖</h3>
+                <p>精彩演出 · 幸运时刻</p>
+              </div>
+            </li>
+            <li class="fx-g" style="--d:.44s">
+              <div class="time">20:50</div>
+              <span class="dot" aria-hidden="true"></span>
+              <div class="body">
+                <h3>合影留念</h3>
+                <p>定格此刻，共赴未来</p>
+              </div>
+            </li>
+          </ol>
+
+          <p class="agenda-note fx" style="--d:.54s">流程以现场实际安排为准 · 期待与您共度良宵</p>
+        </div>
+      </section>
+
+      <!-- 第四屏 · 庆典坐标 -->
+      <section class="screen venue" id="venue" aria-labelledby="venueTitle">
+        <div class="wrap">
+          <div class="section-head fx">
+            <p class="eyebrow">VENUE</p>
+            <h2 class="section-title" id="venueTitle">庆 典 坐 标</h2>
+            <span class="ornament" aria-hidden="true"><i></i><b></b><i></i></span>
+          </div>
+
+          <div class="venue-card">
+            <div class="venue-orb fx" style="--d:.12s" aria-hidden="true">
+              <i></i>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z" />
+                <circle cx="12" cy="10" r="2.6" />
+              </svg>
+            </div>
+
+            <div class="fx" style="--d:.2s">
+              <h3>欧为照明正门广场</h3>
+              <p class="venue-address">广东欧为照明电器科技有限公司<br />由公司侧门入场</p>
+            </div>
+
+            <div class="venue-time fx" style="--d:.28s">
+              <span>2027.01.17</span><i></i><span>周日 18:00</span>
+            </div>
+
+            <div class="chips fx" style="--d:.34s" aria-label="活动提示">
+              <span>18:00 庆典仪式</span>
+              <span>19:00 晚宴</span>
+              <span>正门广场</span>
+            </div>
+
+            <div class="venue-actions fx" style="--d:.42s">
+              <button class="btn-line" type="button" id="copyAddr" data-copy="广东欧为照明电器科技有限公司侧门（欧为照明正门广场）">复制地址</button>
+            </div>
+
+            <p class="venue-note fx" style="--d:.5s">自驾请由侧门进入，现场设有停车指引</p>
+          </div>
+
+          <p class="venue-slogan fx" style="--d:.58s">新园启序 · 向未来</p>
+        </div>
+      </section>
+
+      <!-- 第五屏 · 回执 -->
+      <section class="screen rsvp" id="rsvp" aria-labelledby="rsvpTitle">
+        <div class="wrap">
+          <div class="section-head fx">
+            <p class="eyebrow">RSVP</p>
+            <h2 class="section-title" id="rsvpTitle">如 约 相 聚</h2>
+            <span class="ornament" aria-hidden="true"><i></i><b></b><i></i></span>
+          </div>
+
+          <p class="rsvp-lead fx" style="--d:.12s">新园启序，期待您如约相聚，共享盛典！</p>
+
+          <form class="rsvp-form fx" id="rsvpForm" style="--d:.2s" novalidate>
+            <div class="field">
+              <label for="name">姓名 <i>*</i></label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="请输入您的姓名" required />
+            </div>
+
+            <div class="field">
+              <label for="company">公司 / 机构</label>
+              <input id="company" name="company" type="text" autocomplete="organization" placeholder="请输入公司或机构名称" />
+            </div>
+
+            <div class="field">
+              <label for="phone">手机 <i>*</i></label>
+              <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="11" placeholder="用于接收席位确认信息" required />
+            </div>
+
+            <fieldset class="field">
+              <legend>出席意向</legend>
+              <div class="segmented">
+                <label><input type="radio" name="attend" value="yes" checked /><span>拨冗出席</span></label>
+                <label><input type="radio" name="attend" value="no" /><span>遗憾缺席</span></label>
+              </div>
+            </fieldset>
+
+            <div class="field" id="guestsField">
+              <label for="guests">出席人数</label>
+              <select id="guests" name="guests">
+                <option value="1">仅本人</option>
+                <option value="2">本人 + 1 位随行</option>
+                <option value="3">本人 + 2 位随行</option>
+                <option value="4">本人 + 3 位随行</option>
+              </select>
+            </div>
+
+            <button class="btn-gold" type="submit">提 交 回 执</button>
+            <p class="form-tip">信息仅用于本次盛典登记 · 请于 2027 年 1 月 12 日前回复</p>
+          </form>
+
+          <div class="success" id="success" hidden>
+            <div class="success-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4 10-10" /></svg>
+            </div>
+            <h3>已收到您的回执</h3>
+            <p class="who" id="successName"></p>
+            <p id="successMsg"></p>
+            <button class="btn-line" type="button" id="editRsvp">修改信息</button>
+          </div>
+
+          <div class="contact fx" style="--d:.3s">
+            <span>活动咨询</span>
+            <a href="tel:18676262658">朱小姐 186-7626-2658</a>
+          </div>
+
+          <footer class="footer">
+            <img class="emblem-img footer-emblem" src="assets/ow.png" alt="欧为照明" />
+            <p class="footer-brand">欧为照明 <span>OUWEI LIGHTING</span></p>
+            <div class="footer-actions">
+              <button class="btn-line" type="button" id="shareBtn">分享此邀请</button>
+            </div>
+            <p class="copy">© 2027 广东欧为照明电器科技有限公司<br />新园启序 · 智启新程 · 向未来</p>
+          </footer>
+        </div>
+      </section>
+
+    </main>
+
+    <button class="sound-fab" id="soundBtn" type="button" aria-label="开启背景音乐" aria-pressed="false">
+      <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+  </div>
+
+  <!-- 开启页 -->
+  <div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+    <div class="gate-inner">
+      <img class="emblem-img gate-emblem" src="assets/ow.png" alt="欧为照明" />
+      <p class="gate-kicker">OUWEI LIGHTING · 19TH ANNIVERSARY</p>
+      <h2 class="gate-title" id="gateTitle">您有一封<br />盛典邀请函</h2>
+      <button class="btn-gold" id="openBtn" type="button">开 启 邀 请</button>
+      <p class="gate-hint">建议开启声音 · 沉浸体验</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <style>
+      .gate { display: none !important; }
+      .js .cover-inner > * { opacity: 1 !important; transform: none !important; }
+      .scroll-cue { opacity: 1 !important; }
+      .fx, .fx-g { opacity: 1 !important; transform: none !important; animation: none !important; }
+      body { overflow: auto !important; }
+    </style>
+  </noscript>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
